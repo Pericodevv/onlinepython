@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Yusuf Demirkan Online Python Tool</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <script src="https://unpkg.com/monaco-editor@latest/min/vs/loader.js"></script>
+</head>
+<body>
+    <header>
+        <div class="logo">Yusuf Demirkan Tools</div>
+
+        <nav>
+            <button class="nav-btn" id="toolsBtn">Tools ▼</button>
+
+            <div class="tools-menu" id="toolsMenu" style="display:none; position:absolute; background:rgba(30,0,60,0.95); border-radius:8px; margin-top:5px; padding:8px; z-index:10;">
+                <a href="#" class="tool-item">Python Runner</a>
+                <a href="#" class="tool-item">JSON Formatter</a>
+                <a href="#" class="tool-item">Regex Tester</a>
+            </div>
+
+            <div class="lang-container">
+                <div class="flag-btn" id="flag-en" title="English" tabindex="0">
+                    <img src="https://flagcdn.com/w40/gb.png" alt="English Flag" />
+                </div>
+                <div class="flag-btn" id="flag-tr" title="Türkçe" tabindex="0">
+                    <img src="https://flagcdn.com/w40/tr.png" alt="Türkçe Bayrak" />
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1 id="titleText">Yusuf Demirkan Online Python Tool</h1>
+        <p id="subtitleText">Write and execute Python code instantly.</p>
+    </section>
+
+    <div class="editor-container">
+        <div id="editor"></div>
+        <button class="run-btn" id="runBtn">Run Code</button>
+    </div>
+
+    <div class="output-container">
+        <h3 id="outputTitle">Output</h3>
+        <pre id="output"></pre>
+    </div>
+
+    <footer>
+        <p>📩 contact@perico.dev</p>
+        <p>Dörtçelik Bilişim Teknolojileri 9/A</p>
+        <p>© 2026 — Coding by Perico</p>
+    </footer>
+
+    <div id="cursorGlow"></div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
